@@ -2,4 +2,4 @@
 
 Pack servi aux joueurs du serveur (« Les naufragés de l'Élio »). Les sources sont dans le dépôt privé du projet ; ce dépôt ne contient que les zips publiés, un par version, nommés par leur empreinte SHA-1.
 
-Version en service : `nemelio-pack-d092875df541e9e5c04271b95ab108d7aee17a0e.zip` (SHA-1 `d092875df541e9e5c04271b95ab108d7aee17a0e`) : pack servi 637e673c + portail d'élio animé de l'Éveil (nemelio-eveil 0.2.0), 17/12.
+Version en service : `nemelio-pack-07177b2b46e61b535687bee103bc6e003046e125.zip` (SHA-1 `07177b2b46e61b535687bee103bc6e003046e125`) : pack servi 637e673c + brigadière Ortie Mûrier (peau, morion, rondache), 17/12.

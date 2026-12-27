@@ -2,4 +2,4 @@
 
 Pack servi aux joueurs du serveur (« Les naufragés de l'Élio »). Les sources sont dans le dépôt privé du projet ; ce dépôt ne contient que les zips publiés, un par version, nommés par leur empreinte SHA-1.
 
-Version en service : `nemelio-pack-4e28ab392bbfe079efe46802b1aadfaa5cc23920.zip` (SHA-1 `4e28ab392bbfe079efe46802b1aadfaa5cc23920`) : pack servi effb5c5e + menu, insignes et portraits des rangs, police de la barre de quête un cran plus petite, 19/12.
+Version en service le 27/12/2026 : `nemelio-pack-dbe3f0f2ca5a0007bfbbdba3fb78dbb125f1c07b.zip`, téléchargée par l'adresse d'un commit : ne supprimer aucune branche et ne pas réécrire l'historique. Version suivante, prête : `nemelio-pack-943e6d681d57d29371ab1b525fe7f2cbe3ded8c5.zip`.
